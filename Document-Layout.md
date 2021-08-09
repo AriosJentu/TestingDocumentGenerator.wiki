@@ -17,7 +17,7 @@ This classes contained in `Imports.Documents` module.
 
 ### PageStyle
 Class with style information about page of document. Contains next arguments:
-- `test_format_string` &mdash; format-type string with content of test option of the page. Must containing `{excercises}` element in string to replace them with excercises of the test, and some other text `{arg1}`, `{arg2}` from executing `Entries` elements
+- `test_format_string` &mdash; format-type string with content of test option of the page. Must containing `{excercises}` element in string to replace them with excercises of the test, and some other text `{arg1}`, `{arg2}` from executing `Entries` elements. Also, there is two parameters can be placed &mdash; `{control_event}` for name of the control event, and `{event_number}` &mdash; for number of the control event.
 - `excercise_format_string` &mdash; Format-type string for test. Must containing `{title}` and `{tasks}` elements in string.
 - `tasks_format_string` &mdash; Format-type string for tasks. Must containing `{task}` element in string.
 Usage:
