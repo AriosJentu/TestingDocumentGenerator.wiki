@@ -28,7 +28,7 @@ tasks_format = "\n\t\t\t{task}"
 
 page_style = Imports.Documents.PageStyle(test_format, excercise_format, tasks_format)
 ```
-This example generates special page style formatting for tests, exercises, and tasks (about `{control_event}` and `{event_number} you can read at [Document Entries](https://github.com/AriosJentu/TestingDocumentGenerator/wiki/Document-Entries) page). Also, check [tests](https://github.com/AriosJentu/TestingDocumentGenerator/blob/tests/Modules/test1/Information/Test1.py) branch for examples.
+This example generates special page style formatting for tests, exercises, and tasks (about `{control_event}` and `{event_number}` you can read at [Document Entries](https://github.com/AriosJentu/TestingDocumentGenerator/wiki/Document-Entries) page). Also, check [tests](https://github.com/AriosJentu/TestingDocumentGenerator/blob/tests/Modules/test1/Information/Test1.py) branch for examples.
 
 ### DocumentLayout
 Class to work with document layout information. Contains next arguments:
