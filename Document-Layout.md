@@ -35,7 +35,7 @@ Class to work with document layout information. Contains next arguments:
 - `layout_path` &mdash; path of the layout file. This file will be used to generate new file with content with this layout. Must contain `content_string` word, and also can contain some `module_path_string`'s to replace content and module paths respectively. Example of layout file can be found in [tests](https://github.com/AriosJentu/TestingDocumentGenerator/blob/tests/Modules/test1/Layouts/sample.tex) branch.
 - `page_style` &mdash; object of `PageStyle` class, contain information about style of the pages in document.
 - `content_string` &mdash; string which will be replaced with content. By default it's `#CONTENT#`. 
-- `module_path_string` &mdash; string which will be replaced with module path, if layout file contain some relative imports. By default it's `#MODULE#`. (for example, `\usepackage{#MODULE#/style.sty}`).
+- `module_path_string` &mdash; string which will be replaced with module path, if layout file contain some relative imports. By default it's `#MODULE#`. (for example, `\usepackage{#MODULE#/Styles/style.sty}`).
 Usage:
 ```Python
 layout_path = "Layouts/layout.tex"
