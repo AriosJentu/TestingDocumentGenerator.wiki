@@ -103,10 +103,10 @@ tasksinfo2 = Imports.Tasks.TasksInformation(tasks2)
 This example generates two tasks informations. From first tasks, task will be chosen `3` times, from second tasks will be chosen only `1` task.
 
 ## Choose task from different file for `updater`-function
-If there are tasks which can be updated from special file, for this case, another type of tasks can be applied &mdash; `TaskGetter`. This type of tasks can choose random task from file, and generate string of the task. Tasks must be readed firstly, and then use. *Remark* &mdash; this kind of tasks haven't information about module location, so there is function to add prefix to the file with adding module manually:
+If there are tasks which can be updated from special file, for this case, another type of tasks can be applied &mdash; `TaskGetter`. This type of tasks can choose random task from file, and generate string of the task. Tasks must be readed firstly, and then use. *Remark* &mdash; this kind of tasks haven't information about module location, so there is function to add prefix to the file with adding module manually. Also, in `Imports` module exists variable `MODULE_PATH` which keeps itself current module location.
 ```Python
 external_tasks = Imports.Tasks.TasksGetter("Tasks/External.txt")
-external_tasks.add_prefix_path("Modules/ExampleModule")
+external_tasks.add_prefix_path(Imports.MODULE_PATH)
 external_tasks.read_information()
 
 def updater_function(task_text):
