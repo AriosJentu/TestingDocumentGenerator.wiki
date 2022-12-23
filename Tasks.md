@@ -2,7 +2,7 @@ There is some information about tasks
 
 # Classes
 This project contains the following main types of tasks generators: 
-- `TasksGetter` &mdash; simple tasks class which used to read tasks from files in string formatting forms (do not use this class for `Excercise`s)
+- `TasksGetter` &mdash; simple tasks class which used to read tasks from files in string formatting forms (do not use this class for `Exercise`s)
 - `Tasks` &mdash; parent class from which created custom tasks classes for `Exercise`s. Can be used only as parent class for your own tasks class. Based on `TasksGetter` class.
 - `BasicTasks` &mdash; basic tasks class. Contains `filepath` with tasks, all tasks separated with new line.
 - `SpecificTasks` &mdash; specific tasks class. Contains list of `SpecificTasksInfo` objects.
@@ -93,8 +93,8 @@ tasks2 = Imports.Tasks.SpecificTasks([task1, task2])
 This example generates one basic task, and one specific tasks with two files. Then set for basic task and first specific it's `updater`-function as function which replace `12` to `14`.
 
 ## Define Information
-After generating tasks, and set it's `updater`-functions, need to define information about them to the excercises. It can be defined with `TasksInformation` class.
-This class contains task and it's repeating count. By default, repeating count is `1`, which suggests that excercise will choose only one task from this `Tasks` class.
+After generating tasks, and set it's `updater`-functions, need to define information about them to the exercises. It can be defined with `TasksInformation` class.
+This class contains task and it's repeating count. By default, repeating count is `1`, which suggests that exercise will choose only one task from this `Tasks` class.
 Usage:
 ```Python
 tasksinfo1 = Imports.Tasks.TasksInformation(tasks1, 3)
