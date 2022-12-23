@@ -17,16 +17,16 @@ This classes contained in `Imports.Documents` module.
 
 ### PageStyle
 Class with style information about page of document. Contains next arguments:
-- `test_format_string` &mdash; format-type string with content of test option of the page. Must containing `{excercises}` element in string to replace them with excercises of the test, and some other text `{arg1}`, `{arg2}` from executing `Entries` elements.
-- `excercise_format_string` &mdash; format-type string for test. Must containing `{title}` and `{tasks}` elements in string.
+- `test_format_string` &mdash; format-type string with content of test option of the page. Must containing `{exercises}` element in string to replace them with exercises of the test, and some other text `{arg1}`, `{arg2}` from executing `Entries` elements.
+- `exercise_format_string` &mdash; format-type string for test. Must containing `{title}` and `{tasks}` elements in string.
 - `tasks_format_string` &mdash; format-type string for tasks. Must containing `{task}` element in string.
 Usage:
 ```Python
-test_format = "\t\\generatepage{{{control_event} \\#{event_number}}}{{{student}}}{{{group}}}{{\n{excercises}\n\t}}\n"
-excercise_format = "\t\t\\item {title}\n{tasks}"
+test_format = "\t\\generatepage{{{control_event} \\#{event_number}}}{{{student}}}{{{group}}}{{\n{exercises}\n\t}}\n"
+exercise_format = "\t\t\\item {title}\n{tasks}"
 tasks_format = "\n\t\t\t{task}" 
 
-page_style = Imports.Documents.PageStyle(test_format, excercise_format, tasks_format)
+page_style = Imports.Documents.PageStyle(test_format, exercise_format, tasks_format)
 ```
 This example generates special page style formatting for tests, exercises, and tasks (about `{control_event}` and `{event_number}` you can read at [Document Entries](https://github.com/AriosJentu/TestingDocumentGenerator/wiki/Document-Entries) page). Also, check [tests](https://github.com/AriosJentu/TestingDocumentGenerator/blob/tests/Modules/test1/Information/Test1.py) branch for examples.
 
