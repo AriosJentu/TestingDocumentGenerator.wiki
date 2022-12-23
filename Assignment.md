@@ -26,7 +26,7 @@ Usage:
 control_event = "My First Assignment"
 event_number = 1
 my_layout = Imports.Documents.DocumentLayout(layout_location, page_style)
-document_test = Imports.Tests.Test([excercise1, excercise2, excercise3])
+document_test = Imports.Tests.Test([exercise1, exercise2, exercise3])
 document_entries = Imports.Entries.DocumentEntries(control_event=control_event, event_number=event_number)
 
 class MyAssignment(Imports.Assignments.Assignment):
