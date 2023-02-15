@@ -29,7 +29,7 @@ tasks_format = "\n\t\t\t{task}"
 page_style = Imports.Documents.PageStyle(test_format, exercise_format, tasks_format)
 ```
 This example generates special page style formatting for tests, exercises, and tasks (about `{control_event}` and `{event_number}` you can read at [Document Entries](https://github.com/AriosJentu/TestingDocumentGenerator/wiki/Document-Entries) page). Also, check [tests](https://github.com/AriosJentu/TestingDocumentGenerator/blob/tests/Modules/test1/Information/Test1.py) branch for examples.
-#### `Updater` function
+#### `Updater`-function
 For `PageStyle` object there is exist functional method `set_updater_page_content_function` to update current page content. It needs to change some generation style defects at generation.
 Usage:
 ```Python
