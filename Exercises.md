@@ -25,9 +25,9 @@ For exercises there is exist formatting string, if exercise needs to use non-def
 
 ```Python
 exercise3 = Imports.Exercises.Exercise([tasksinfo4], title="Title of the exercise", exercise_format="{title}")
-exercise3.set_exercise_format("{title}\n{tasks}")
+exercise3.set_exercise_format("Exercise 3: {title}\n{tasks}")
 ```
-This example creates exercise with only-title generation, but next line set new exercise format for two lines - title and all exercise tasks.
+This example creates exercise with only-title generation, but next line set new exercise format for two lines - title with string at the beginning `Exercise 3` and all exercise tasks.
 
 To shuffle tasks (by default there is no shuffling) in exercise, use method `set_shuffle_state` with boolean argument:
 ```Python
