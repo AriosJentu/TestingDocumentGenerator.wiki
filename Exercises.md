@@ -21,6 +21,14 @@ exercise2 = Imports.Exercises.Exercise([tasksinfo3], title="Title of the exercis
 ```
 This example generates two exercises with two tasks information. First exercise haven't title, second has a title `Title of the exercise`. Also, available method `append` to append tasks information into exercise.
 
+For exercises there is exist formatting string, if exercise needs to use non-default formatting string. Argument for formatting string named `exercise_format`, but can be set and get with methods `set_exercise_format` and `get_exercise_format`. Formatting string needs to contain `{title}` and `{tasks}` substrings for formatting.
+
+```Python
+exercise3 = Imports.Exercises.Exercise([tasksinfo4], title="Title of the exercise", exercise_format="{title}")
+exercise3.set_exercise_format("{title}\n{tasks}")
+```
+This example creates exercise with only-title generation, but next line set new exercise format for two lines - title and all exercise tasks.
+
 To shuffle tasks (by default there is no shuffling) in exercise, use method `set_shuffle_state` with boolean argument:
 ```Python
 exercise.set_shuffle_state(True)
